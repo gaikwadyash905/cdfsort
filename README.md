@@ -3,6 +3,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![C++17](https://img.shields.io/badge/C%2B%2B-17%20header--only-00599C.svg)](include/cdfsort.hpp)
 [![Platforms](https://img.shields.io/badge/arch-x86__64%20%7C%20ARM64-success.svg)](results/test_all.txt)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24769858.svg)](https://doi.org/10.5281/zenodo.24769858)
 
 > Fast, single-header C++17 sorting library that splits numbers evenly using their own distribution — no SIMD needed. Supports `int32_t`, `uint32_t`, `int64_t`, `uint64_t`, `float`, and `double`.
 
@@ -229,6 +230,22 @@ Full Criterion hot-cache vs. cold-cache scaling (`n = 100..1M`, vs Rust `ipnsort
 - **In-place `O(1)` extra RAM, stability, custom comparators, or small arrays (`n < 10k`):** Use `std::sort`, `pdqsort`, `rust_ipnsort`, or `std::stable_sort`.
 - **Interleaved ascending/descending sequences (`interleaved_asc_desc`: `174.04 ms` vs `157.68 ms` `std::sort`):** In-place partitioning wins when allocating and scattering `O(n)` scratch outweighs comparison cost.
 - **Hard constraints:** Unstable, single-threaded, primitive numeric types only; arrays larger than `2^32 - 1` elements fall back to `std::sort`.
+
+## Citation
+
+If you use `cdfsort` in academic work or benchmarks, please cite it via [CITATION.cff](CITATION.cff) or the Zenodo record:
+
+```bibtex
+@software{gaikwad_2026_cdfsort,
+  author       = {Gaikwad, Yash},
+  title        = {cdfsort: Empirical-CDF MSD Bucket Sort for Primitive Numeric Arrays},
+  year         = 2026,
+  publisher    = {Zenodo},
+  version      = {v1.0.0},
+  doi          = {10.5281/zenodo.24769858},
+  url          = {https://doi.org/10.5281/zenodo.24769858}
+}
+```
 
 ## License
 
