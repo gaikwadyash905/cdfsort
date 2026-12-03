@@ -3,7 +3,7 @@ title: "cdfsort: Empirical-CDF MSD Bucket Sort for Primitive Numeric Arrays"
 message: "If you use cdfsort in academic work or benchmarks, please cite it using this metadata."
 type: software
 authors:
-  - given-names: "Yash Arun"
+  - given-names: "Yash"
     family-names: "Gaikwad"
     affiliation: "Independent Researcher"
     orcid: "https://orcid.org/0009-0002-7015-9212"
