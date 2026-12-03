@@ -21,6 +21,6 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Install ARM64 cross toolchain and QEMU user emulation
-        run: sudo apt-get update && sudo apt-get install -y g++-aarch64-linux-gnu qemu-user-static
+        run: sudo apt-get update && (sudo apt-get install -y g++-aarch64-linux-gnu qemu-user || sudo apt-get install -y g++-aarch64-linux-gnu qemu-user-static)
       - name: Run dual-architecture tests (x86_64 + ARM64 QEMU)
         run: make test-arch
