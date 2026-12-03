@@ -1,0 +1,26 @@
+name: CI
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+
+jobs:
+  compilers:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        target: [ test-gcc, test-clang ]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Run ${{ matrix.target }}
+        run: make ${{ matrix.target }}
+
+  dual-arch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install ARM64 cross toolchain and QEMU user emulation
+        run: sudo apt-get update && sudo apt-get install -y g++-aarch64-linux-gnu qemu-user-static
+      - name: Run dual-architecture tests (x86_64 + ARM64 QEMU)
+        run: make test-arch

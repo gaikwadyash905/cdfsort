@@ -1,0 +1,3 @@
+clang++ -O1 -g -std=c++17 -fsanitize=address,undefined -fno-sanitize-recover=undefined -Wall -Wextra -Wno-unused-function -Iinclude -o test_cdfsort_asan tests/test_cdfsort.cpp
+./test_cdfsort_asan 300
+OK: IEEE-754 totalOrder + weakness regressions + 4800 fuzz checks passed

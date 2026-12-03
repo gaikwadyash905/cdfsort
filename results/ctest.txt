@@ -1,0 +1,7 @@
+Test project /home/gaikwadyash905/Downloads/cdfsort/build
+    Start 1: cdfsort_fuzz
+1/1 Test #1: cdfsort_fuzz .....................   Passed   24.19 sec
+
+100% tests passed, 0 tests failed out of 1
+
+Total Test time (real) =  24.19 sec

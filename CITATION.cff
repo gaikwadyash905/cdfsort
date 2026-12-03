@@ -1,0 +1,30 @@
+cff-version: 1.2.0
+title: "cdfsort: Empirical-CDF MSD Bucket Sort for Primitive Numeric Arrays"
+message: "If you use cdfsort in academic work or benchmarks, please cite it using this metadata."
+type: software
+authors:
+  - given-names: "Yash Arun"
+    family-names: "Gaikwad"
+    affiliation: "Independent Researcher"
+    orcid: "https://orcid.org/0009-0002-7015-9212"
+repository-code: "https://github.com/gaikwadyash905/cdfsort"
+url: "https://github.com/gaikwadyash905/cdfsort"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-03"
+keywords:
+  - sorting-algorithms
+  - learned-sort
+  - empirical-cdf
+  - radix-sort
+  - bucket-sort
+  - cpp17
+  - header-only
+  - ieee-754
+abstract: >-
+  cdfsort is a fast, single-header C++17 sorting library that splits primitive
+  numeric arrays evenly using their own value distribution without hand-written
+  SIMD intrinsics. It combines piecewise-linear empirical CDF partitioning,
+  quantile outlier isolation, Misra-Gries dominant-mode compaction, small-range
+  counting sort, nearly-ordered fast paths, and strict IEEE-754 totalOrder
+  float mapping with O(n log n) worst-case fallback.

@@ -1,0 +1,16 @@
+build/
+build-*/
+*.o
+*.out
+test_cdfsort
+test_cdfsort_*
+bench_cdfsort
+bench_suites
+fuzz_cdfsort
+fuzz_corpus/
+fuzz_corpus_deep/
+CMakeUserPresets.json
+third_party/
+.tools/
+data/
+.DS_Store

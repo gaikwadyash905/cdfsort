@@ -1,0 +1,3 @@
+results/* linguist-generated=true
+assets/*.svg linguist-documentation=true
+BENCHMARKS.md linguist-documentation=true

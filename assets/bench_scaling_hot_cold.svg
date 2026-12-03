@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="300" viewBox="0 0 920 300" role="img" aria-label="Criterion cold-cache scaling 10k to 1M">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 17px; font-weight: 700; fill: #0f172a; }
+  .subtitle { font-size: 12px; fill: #475569; }
+  .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+  .label { font-size: 10.5px; fill: #334155; }
+  .val { font-size: 10px; fill: #334155; font-weight: 600; }
+  .foot { font-size: 10.5px; fill: #64748b; }
+</style>
+<rect width="920" height="300" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="24" y="28" class="title">Cold-Cache Scaling &amp; Throughput (Million Keys / sec, higher is better)</text>
+<text x="24" y="47" class="subtitle">Voultapher/sort-research-rs Criterion medians (results/sort_research_rs_bench.txt · n = 10k, 100k, 1M)</text>
+<rect x="24" y="68" width="424" height="188" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="36" y="86" class="ptitle">95% Sorted Tail (random_s95, Cold Cache)</text>
+<rect x="36" y="94" width="8" height="8" rx="1.5" fill="#2563eb"/>
+<text x="48" y="102" class="label">cdfsort</text>
+<rect x="97.5" y="94" width="8" height="8" rx="1.5" fill="#059669"/>
+<text x="109.5" y="102" class="label">vqsort</text>
+<rect x="152.5" y="94" width="8" height="8" rx="1.5" fill="#e11d48"/>
+<text x="164.5" y="102" class="label">Rust ipnsort</text>
+<rect x="246.5" y="94" width="8" height="8" rx="1.5" fill="#d97706"/>
+<text x="258.5" y="102" class="label">pdqsort</text>
+<rect x="308.0" y="94" width="8" height="8" rx="1.5" fill="#cbd5e1"/>
+<text x="320.0" y="102" class="label">std::sort</text>
+<text x="102.7" y="250" text-anchor="middle" class="ptitle">n = 10k</text>
+<rect x="46.0" y="136.6" width="20.3" height="97.4" rx="2" fill="#2563eb"/>
+<text x="56.1" y="132.6" text-anchor="middle" class="val">323</text>
+<rect x="68.3" y="206.9" width="20.3" height="27.1" rx="2" fill="#059669"/>
+<rect x="90.5" y="210.7" width="20.3" height="23.3" rx="2" fill="#e11d48"/>
+<rect x="112.8" y="216.9" width="20.3" height="17.1" rx="2" fill="#d97706"/>
+<rect x="135.1" y="224.0" width="20.3" height="10.0" rx="2" fill="#cbd5e1"/>
+<text x="236.0" y="250" text-anchor="middle" class="ptitle">n = 100k</text>
+<rect x="179.3" y="145.9" width="20.3" height="88.1" rx="2" fill="#2563eb"/>
+<text x="189.5" y="141.9" text-anchor="middle" class="val">293</text>
+<rect x="201.6" y="211.3" width="20.3" height="22.7" rx="2" fill="#059669"/>
+<rect x="223.9" y="215.7" width="20.3" height="18.3" rx="2" fill="#e11d48"/>
+<rect x="246.1" y="219.6" width="20.3" height="14.4" rx="2" fill="#d97706"/>
+<rect x="268.4" y="225.0" width="20.3" height="9.0" rx="2" fill="#cbd5e1"/>
+<text x="369.3" y="250" text-anchor="middle" class="ptitle">n = 1M</text>
+<rect x="312.7" y="174.4" width="20.3" height="59.6" rx="2" fill="#2563eb"/>
+<text x="322.8" y="170.4" text-anchor="middle" class="val">198</text>
+<rect x="334.9" y="215.7" width="20.3" height="18.3" rx="2" fill="#059669"/>
+<rect x="357.2" y="219.8" width="20.3" height="14.2" rx="2" fill="#e11d48"/>
+<rect x="379.5" y="222.0" width="20.3" height="12.0" rx="2" fill="#d97706"/>
+<rect x="401.7" y="226.6" width="20.3" height="7.4" rx="2" fill="#cbd5e1"/>
+<rect x="472" y="68" width="424" height="188" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="484" y="86" class="ptitle">Uniform Random (random, Cold Cache)</text>
+<rect x="484" y="94" width="8" height="8" rx="1.5" fill="#2563eb"/>
+<text x="496" y="102" class="label">cdfsort</text>
+<rect x="545.5" y="94" width="8" height="8" rx="1.5" fill="#059669"/>
+<text x="557.5" y="102" class="label">vqsort</text>
+<rect x="600.5" y="94" width="8" height="8" rx="1.5" fill="#e11d48"/>
+<text x="612.5" y="102" class="label">Rust ipnsort</text>
+<rect x="694.5" y="94" width="8" height="8" rx="1.5" fill="#d97706"/>
+<text x="706.5" y="102" class="label">pdqsort</text>
+<rect x="756.0" y="94" width="8" height="8" rx="1.5" fill="#cbd5e1"/>
+<text x="768.0" y="102" class="label">std::sort</text>
+<text x="550.7" y="250" text-anchor="middle" class="ptitle">n = 10k</text>
+<rect x="494.0" y="180.1" width="20.3" height="53.9" rx="2" fill="#2563eb"/>
+<text x="504.1" y="176.1" text-anchor="middle" class="val">46</text>
+<rect x="516.3" y="136.6" width="20.3" height="97.4" rx="2" fill="#059669"/>
+<text x="526.4" y="132.6" text-anchor="middle" class="val">83</text>
+<rect x="538.5" y="142.1" width="20.3" height="91.9" rx="2" fill="#e11d48"/>
+<rect x="560.8" y="180.9" width="20.3" height="53.1" rx="2" fill="#d97706"/>
+<rect x="583.1" y="208.1" width="20.3" height="25.9" rx="2" fill="#cbd5e1"/>
+<text x="684.0" y="250" text-anchor="middle" class="ptitle">n = 100k</text>
+<rect x="627.3" y="190.3" width="20.3" height="43.7" rx="2" fill="#2563eb"/>
+<text x="637.5" y="186.3" text-anchor="middle" class="val">37</text>
+<rect x="649.6" y="144.5" width="20.3" height="89.5" rx="2" fill="#059669"/>
+<text x="659.7" y="140.5" text-anchor="middle" class="val">76</text>
+<rect x="671.9" y="162.7" width="20.3" height="71.3" rx="2" fill="#e11d48"/>
+<rect x="694.1" y="187.9" width="20.3" height="46.1" rx="2" fill="#d97706"/>
+<rect x="716.4" y="212.9" width="20.3" height="21.1" rx="2" fill="#cbd5e1"/>
+<text x="817.3" y="250" text-anchor="middle" class="ptitle">n = 1M</text>
+<rect x="760.7" y="190.5" width="20.3" height="43.5" rx="2" fill="#2563eb"/>
+<text x="770.8" y="186.5" text-anchor="middle" class="val">37</text>
+<rect x="782.9" y="158.2" width="20.3" height="75.8" rx="2" fill="#059669"/>
+<text x="793.1" y="154.2" text-anchor="middle" class="val">64</text>
+<rect x="805.2" y="175.3" width="20.3" height="58.7" rx="2" fill="#e11d48"/>
+<rect x="827.5" y="193.4" width="20.3" height="40.6" rx="2" fill="#d97706"/>
+<rect x="849.7" y="216.0" width="20.3" height="18.0" rx="2" fill="#cbd5e1"/>
+<text x="24" y="286" class="foot">Numbers above highlighted bars show peak M keys/s · Cold vs hot difference at 1M is &lt; 2% for cdfsort</text>
+</svg>

@@ -1,0 +1,50 @@
+cmake -B build -DCMAKE_BUILD_TYPE=Release -DCDFSORT_BUILD_BENCH_SUITES=ON
+CMake Deprecation Warning at third_party/highway/CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- Configuring done (0.0s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/gaikwadyash905/Downloads/cdfsort/build
+cmake --build build -j4 --target bench_suites
+gmake[1]: Entering directory '/home/gaikwadyash905/Downloads/cdfsort/build'
+[ 17%] Built target hwy
+[ 97%] Built target hwy_contrib
+[ 98%] Building CXX object CMakeFiles/bench_suites.dir/bench/bench_suites.cpp.o
+In file included from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/tbb/include/tbb/concurrent_queue.h:20,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o/scheduler.hpp:45,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o/ips4o_fwd.hpp:44,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o/ips4o.hpp:42,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o.hpp:38,
+                 from /home/gaikwadyash905/Downloads/cdfsort/bench/bench_suites.cpp:14:
+/home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/tbb/include/tbb/internal/_concurrent_queue_impl.h:744:21: warning: ‘template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator’ is deprecated [-Wdeprecated-declarations]
+  744 |         public std::iterator<std::forward_iterator_tag,Value> {
+      |                     ^~~~~~~~
+In file included from /usr/include/c++/16/bits/stl_algobase.h:64,
+                 from /usr/include/c++/16/algorithm:62,
+                 from /home/gaikwadyash905/Downloads/cdfsort/include/cdfsort.hpp:25,
+                 from /home/gaikwadyash905/Downloads/cdfsort/bench/bench_suites.cpp:12:
+/usr/include/c++/16/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+/home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/tbb/include/tbb/internal/_concurrent_queue_impl.h:1003:21: warning: ‘template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator’ is deprecated [-Wdeprecated-declarations]
+ 1003 |         public std::iterator<std::forward_iterator_tag,Value> {
+      |                     ^~~~~~~~
+/usr/include/c++/16/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+[100%] Linking CXX executable bench_suites
+[100%] Built target bench_suites
+gmake[1]: Leaving directory '/home/gaikwadyash905/Downloads/cdfsort/build'
+== Dataset: data/books_20M.sosd (shuffled) ==
+books_20M.sosd_shuf u64    n=20000000   | std::sort:1893.38ms | pdqsort:767.59ms | ska_sort:669.15ms | ips4o:653.16ms | ips2ra:609.36ms | learned:614.56ms | vqsort:434.71ms | cdfsort:774.04ms
+== Dataset: data/fb_20M.sosd (shuffled) ==
+fb_20M.sosd_shuf   u64    n=20000000   | std::sort:1970.79ms | pdqsort:756.34ms | ska_sort:762.40ms | ips4o:616.43ms | ips2ra:580.61ms | learned:785.80ms | vqsort:430.40ms | cdfsort:862.34ms
+== Dataset: data/osm_20M.sosd (shuffled) ==
+osm_20M.sosd_shuf  u64    n=20000000   | std::sort:1686.99ms | pdqsort:786.10ms | ska_sort:666.65ms | ips4o:642.19ms | ips2ra:551.78ms | learned:849.10ms | vqsort:413.62ms | cdfsort:732.17ms

@@ -1,0 +1,28 @@
+== int64, n = 10000000 (ms, median) ==
+distribution        std::sort lsd11_fair  msd8_fair    cdfsort | vs std::sort  vs lsd11  vs msd8
+uniform_64bit           800.4      381.9      335.1      379.7 |        2.11x     1.01x    0.88x
+timestamps_ns           783.4      355.8      350.8      386.8 |        2.03x     0.92x    0.91x
+normal                  782.1      351.4      380.9      406.2 |        1.93x     0.86x    0.94x
+zipf_1.2                339.2      200.0      344.6      244.4 |        1.39x     0.82x    1.41x
+outlier_sandwich        736.4      344.8      385.4      320.4 |        2.30x     1.08x    1.20x
+heavy_50pct_zero        510.1      346.3      391.4      306.0 |        1.67x     1.13x    1.28x
+random_p5               203.1      377.2      381.1       63.6 |        3.20x     5.94x    6.00x
+random_d20              302.3      211.9      333.7       43.0 |        7.04x     4.93x    7.77x
+pipe_organ              965.2      402.0      405.1      322.1 |        3.00x     1.25x    1.26x
+near_rev_dups           252.8      271.8      341.9       59.0 |        4.28x     4.60x    5.79x
+sorted                  163.0      423.2       11.2       13.1 |       12.44x    32.29x    0.85x
+sorted_95_tail          395.1      396.6      437.3       53.7 |        7.36x     7.39x    8.14x
+sorted_1pct_swaps       175.7      438.4      378.6       50.6 |        3.47x     8.67x    7.49x
+sorted_0.1pct_swaps      166.1      382.9      374.6       42.6 |        3.89x     8.98x    8.78x
+sorted_runs_1k          643.3      458.0      394.9      434.3 |        1.48x     1.05x    0.91x
+interleaved             164.4      281.0      360.6      553.9 |        0.30x     0.51x    0.65x
+
+== uint32 & double, n = 10000000 (ms, median) ==
+type/dist           std::sort lsd11_fair    cdfsort | vs std::sort  vs lsd11
+u32/uniform             783.6      185.1      321.7 |        2.44x     0.58x
+f64/uniform_01          956.0      452.4      467.1 |        2.05x     0.97x
+f64/lognormal          1006.5      538.3      445.6 |        2.26x     1.21x
+f64/pareto_heavy        979.7      672.5      511.7 |        1.91x     1.31x
+f32/pareto_heavy        838.9          -      322.5 |        2.60x         -
+
+correctness: ALL PASSED

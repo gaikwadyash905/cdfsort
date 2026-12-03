@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="320" viewBox="0 0 920 320" role="img" aria-label="20M real-world SOSD sorting benchmarks">
+<style>
+  text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif; }
+  .title { font-size: 17px; font-weight: 700; fill: #0f172a; }
+  .subtitle { font-size: 12px; fill: #475569; }
+  .ptitle { font-size: 12px; font-weight: 700; fill: #1e293b; }
+  .label { font-size: 10.5px; fill: #334155; }
+  .label-cdf { font-size: 10.5px; font-weight: 700; fill: #1d4ed8; }
+  .val { font-size: 10px; fill: #334155; }
+  .val-win { font-size: 10px; font-weight: 700; fill: #0f172a; }
+  .foot { font-size: 10.5px; fill: #64748b; }
+</style>
+<rect width="920" height="320" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.5"/>
+<text x="24" y="28" class="title">20,000,000 Shuffled Real-World Keys (SOSD Datasets, uint64_t)</text>
+<text x="24" y="47" class="subtitle">results/bench_real_20m.txt (--shuffle --format sosd) · cdfsort achieves 2.29×–2.45× speedup over std::sort</text>
+<rect x="24" y="68" width="278" height="210" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="34" y="86" class="ptitle">books_20M (Shuffled SOSD)</text>
+<text x="102" y="107.5" text-anchor="end" class="label-cdf">cdfsort</text>
+<rect x="108" y="94.0" width="53.1" height="17.2" rx="2" fill="#2563eb"/>
+<text x="165.1" y="107.5" class="val-win">774 ms (2.45×)</text>
+<text x="102" y="129.7" text-anchor="end" class="label">vqsort (AVX2)</text>
+<rect x="108" y="116.2" width="29.8" height="17.2" rx="2" fill="#059669"/>
+<text x="141.8" y="129.7" class="val-win">435 ms ★</text>
+<text x="102" y="152.0" text-anchor="end" class="label">IPS²Ra</text>
+<rect x="108" y="138.5" width="41.8" height="17.2" rx="2" fill="#7c3aed"/>
+<text x="153.8" y="152.0" class="val">609 ms</text>
+<text x="102" y="174.2" text-anchor="end" class="label">IPS⁴o</text>
+<rect x="108" y="160.8" width="44.8" height="17.2" rx="2" fill="#0891b2"/>
+<text x="156.8" y="174.2" class="val">653 ms</text>
+<text x="102" y="196.5" text-anchor="end" class="label">LearnedSort</text>
+<rect x="108" y="183.0" width="42.2" height="17.2" rx="2" fill="#94a3b8"/>
+<text x="154.2" y="196.5" class="val">615 ms</text>
+<text x="102" y="218.7" text-anchor="end" class="label">ska_sort</text>
+<rect x="108" y="205.2" width="45.9" height="17.2" rx="2" fill="#64748b"/>
+<text x="157.9" y="218.7" class="val">669 ms</text>
+<text x="102" y="241.0" text-anchor="end" class="label">pdqsort</text>
+<rect x="108" y="227.5" width="52.7" height="17.2" rx="2" fill="#d97706"/>
+<text x="164.7" y="241.0" class="val">768 ms</text>
+<text x="102" y="263.2" text-anchor="end" class="label">std::sort</text>
+<rect x="108" y="249.8" width="130.0" height="17.2" rx="2" fill="#cbd5e1"/>
+<text x="242.0" y="263.2" class="val">1893 ms</text>
+<rect x="320" y="68" width="278" height="210" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="330" y="86" class="ptitle">fb_20M (Shuffled SOSD)</text>
+<text x="398" y="107.5" text-anchor="end" class="label-cdf">cdfsort</text>
+<rect x="404" y="94.0" width="56.9" height="17.2" rx="2" fill="#2563eb"/>
+<text x="464.9" y="107.5" class="val-win">862 ms (2.29×)</text>
+<text x="398" y="129.7" text-anchor="end" class="label">vqsort (AVX2)</text>
+<rect x="404" y="116.2" width="28.4" height="17.2" rx="2" fill="#059669"/>
+<text x="436.4" y="129.7" class="val-win">430 ms ★</text>
+<text x="398" y="152.0" text-anchor="end" class="label">IPS²Ra</text>
+<rect x="404" y="138.5" width="38.3" height="17.2" rx="2" fill="#7c3aed"/>
+<text x="446.3" y="152.0" class="val">581 ms</text>
+<text x="398" y="174.2" text-anchor="end" class="label">IPS⁴o</text>
+<rect x="404" y="160.8" width="40.7" height="17.2" rx="2" fill="#0891b2"/>
+<text x="448.7" y="174.2" class="val">616 ms</text>
+<text x="398" y="196.5" text-anchor="end" class="label">LearnedSort</text>
+<rect x="404" y="183.0" width="51.8" height="17.2" rx="2" fill="#94a3b8"/>
+<text x="459.8" y="196.5" class="val">786 ms</text>
+<text x="398" y="218.7" text-anchor="end" class="label">ska_sort</text>
+<rect x="404" y="205.2" width="50.3" height="17.2" rx="2" fill="#64748b"/>
+<text x="458.3" y="218.7" class="val">762 ms</text>
+<text x="398" y="241.0" text-anchor="end" class="label">pdqsort</text>
+<rect x="404" y="227.5" width="49.9" height="17.2" rx="2" fill="#d97706"/>
+<text x="457.9" y="241.0" class="val">756 ms</text>
+<text x="398" y="263.2" text-anchor="end" class="label">std::sort</text>
+<rect x="404" y="249.8" width="130.0" height="17.2" rx="2" fill="#cbd5e1"/>
+<text x="538.0" y="263.2" class="val">1971 ms</text>
+<rect x="616" y="68" width="278" height="210" rx="6" fill="#f8fafc" stroke="#e2e8f0"/>
+<text x="626" y="86" class="ptitle">osm_20M (Shuffled SOSD)</text>
+<text x="694" y="107.5" text-anchor="end" class="label-cdf">cdfsort</text>
+<rect x="700" y="94.0" width="56.4" height="17.2" rx="2" fill="#2563eb"/>
+<text x="760.4" y="107.5" class="val-win">732 ms (2.30×)</text>
+<text x="694" y="129.7" text-anchor="end" class="label">vqsort (AVX2)</text>
+<rect x="700" y="116.2" width="31.9" height="17.2" rx="2" fill="#059669"/>
+<text x="735.9" y="129.7" class="val-win">414 ms ★</text>
+<text x="694" y="152.0" text-anchor="end" class="label">IPS²Ra</text>
+<rect x="700" y="138.5" width="42.5" height="17.2" rx="2" fill="#7c3aed"/>
+<text x="746.5" y="152.0" class="val">552 ms</text>
+<text x="694" y="174.2" text-anchor="end" class="label">IPS⁴o</text>
+<rect x="700" y="160.8" width="49.5" height="17.2" rx="2" fill="#0891b2"/>
+<text x="753.5" y="174.2" class="val">642 ms</text>
+<text x="694" y="196.5" text-anchor="end" class="label">LearnedSort</text>
+<rect x="700" y="183.0" width="65.4" height="17.2" rx="2" fill="#94a3b8"/>
+<text x="769.4" y="196.5" class="val">849 ms</text>
+<text x="694" y="218.7" text-anchor="end" class="label">ska_sort</text>
+<rect x="700" y="205.2" width="51.4" height="17.2" rx="2" fill="#64748b"/>
+<text x="755.4" y="218.7" class="val">667 ms</text>
+<text x="694" y="241.0" text-anchor="end" class="label">pdqsort</text>
+<rect x="700" y="227.5" width="60.6" height="17.2" rx="2" fill="#d97706"/>
+<text x="764.6" y="241.0" class="val">786 ms</text>
+<text x="694" y="263.2" text-anchor="end" class="label">std::sort</text>
+<rect x="700" y="249.8" width="130.0" height="17.2" rx="2" fill="#cbd5e1"/>
+<text x="834.0" y="263.2" class="val">1687 ms</text>
+<text x="24" y="306" class="foot">SOSD files are shuffled before each timed run so presorted fast paths are not triggered · Speedup relative to std::sort shown for cdfsort</text>
+</svg>

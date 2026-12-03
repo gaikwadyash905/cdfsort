@@ -1,0 +1,3 @@
+g++ -O2 -march=native -std=c++17 -Wall -Wextra -Wno-unused-function -Iinclude -o test_cdfsort tests/test_cdfsort.cpp
+./test_cdfsort 1500
+OK: IEEE-754 totalOrder + weakness regressions + 12000 fuzz checks passed

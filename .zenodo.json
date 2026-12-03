@@ -1,0 +1,22 @@
+{
+  "title": "cdfsort: Empirical-CDF MSD Bucket Sort for Primitive Numeric Arrays",
+  "description": "Fast, single-header C++17 sorting library that splits primitive numeric arrays (int32_t, uint32_t, int64_t, uint64_t, float, double) evenly using their own distribution without hand-written SIMD. Includes quantile outlier isolation, Misra-Gries mode compaction, nearly-ordered fast paths, strict IEEE-754 totalOrder float mapping, and reproducible benchmarks against vqsort, IPS4o, IPS2Ra, LearnedSort, pdqsort, ska_sort, BlockQuicksort, and Rust ipnsort.",
+  "upload_type": "software",
+  "license": "mit",
+  "access_right": "open",
+  "creators": [
+    {
+      "name": "Gaikwad, Yash Arun",
+      "affiliation": "Independent Researcher",
+      "orcid": "0009-0002-7015-9212"
+    }
+  ],
+  "keywords": [
+    "sorting algorithms",
+    "empirical CDF",
+    "learned sorting",
+    "C++17",
+    "header-only library",
+    "IEEE 754 totalOrder"
+  ]
+}

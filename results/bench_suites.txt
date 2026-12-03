@@ -1,0 +1,308 @@
+cmake -B build -DCMAKE_BUILD_TYPE=Release -DCDFSORT_BUILD_BENCH_SUITES=ON
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Deprecation Warning at third_party/highway/CMakeLists.txt:28 (cmake_policy):
+  The OLD behavior for policy CMP0111 will be removed from a future version
+  of CMake.
+
+  The cmake-policies(7) manual explains that the OLD behaviors of all
+  policies are deprecated and that a policy should be set to OLD only under
+  specific short-term circumstances.  Projects should be ported to the NEW
+  behavior and not rely on setting a policy to OLD.
+
+
+-- The C compiler identification is GNU 16.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Performing Test ATOMICS_LOCK_FREE_INSTRUCTIONS
+-- Performing Test ATOMICS_LOCK_FREE_INSTRUCTIONS - Success
+-- Performing Test HWY_EMSCRIPTEN
+-- Performing Test HWY_EMSCRIPTEN - Failed
+-- Performing Test HWY_RISCV
+-- Performing Test HWY_RISCV - Failed
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+-- Looking for sys/auxv.h
+-- Looking for sys/auxv.h - found
+-- Looking for asm/hwcap.h
+-- Looking for asm/hwcap.h - not found
+-- Looking for elf_aux_info
+-- Looking for elf_aux_info - not found
+-- Configuring done (2.1s)
+-- Generating done (0.1s)
+-- Build files have been written to: /home/gaikwadyash905/Downloads/cdfsort/build
+cmake --build build -j4 --target bench_suites
+gmake[1]: Entering directory '/home/gaikwadyash905/Downloads/cdfsort/build'
+[  1%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/nanobenchmark.cc.o
+[  2%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/aligned_allocator.cc.o
+[  4%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/abort.cc.o
+[  5%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/os_rng.cc.o
+[  7%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/per_target.cc.o
+[  8%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/perf_counters.cc.o
+[ 10%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/print.cc.o
+[ 11%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/profiler.cc.o
+[ 13%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/stats.cc.o
+[ 14%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/targets.cc.o
+[ 15%] Building CXX object third_party/highway/CMakeFiles/hwy.dir/hwy/timer.cc.o
+[ 17%] Linking CXX static library libhwy.a
+[ 17%] Built target hwy
+[ 20%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_f16a.cc.o
+[ 20%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_f16d.cc.o
+[ 21%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_f32a.cc.o
+[ 23%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_f32d.cc.o
+[ 24%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_f64a.cc.o
+[ 26%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_f64d.cc.o
+[ 27%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_i16a.cc.o
+[ 28%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_i16d.cc.o
+[ 30%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_i32a.cc.o
+[ 31%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_i32d.cc.o
+[ 33%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_i64a.cc.o
+[ 34%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_i64d.cc.o
+[ 36%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_u16a.cc.o
+[ 37%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_u16d.cc.o
+[ 39%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_u32a.cc.o
+[ 40%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_u32d.cc.o
+[ 42%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_u64a.cc.o
+[ 43%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort_u64d.cc.o
+[ 44%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_128a.cc.o
+[ 46%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_128d.cc.o
+[ 47%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_f16a.cc.o
+[ 49%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_f16d.cc.o
+[ 50%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_f32a.cc.o
+[ 52%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_f32d.cc.o
+[ 53%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_f64a.cc.o
+[ 55%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_f64d.cc.o
+[ 56%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_have.cc.o
+[ 57%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_i16a.cc.o
+[ 59%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_i16d.cc.o
+[ 60%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_i32a.cc.o
+[ 62%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_i32d.cc.o
+[ 63%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_i64a.cc.o
+[ 65%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_i64d.cc.o
+[ 66%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_kv128a.cc.o
+[ 68%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_kv128d.cc.o
+[ 72%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_kv64a.cc.o
+[ 72%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_u16a.cc.o
+[ 72%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_kv64d.cc.o
+[ 73%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_u16d.cc.o
+[ 75%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_u32a.cc.o
+[ 76%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_u32d.cc.o
+[ 78%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_u64a.cc.o
+[ 79%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort_u64d.cc.o
+[ 81%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/coder/range_coder.cc.o
+[ 82%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/iguana/ans.cc.o
+[ 84%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/iguana/iguana.cc.o
+[ 85%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/hash/phast.cc.o
+[ 86%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/hash/shardmul.cc.o
+[ 88%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/hash/cuckoo2x2.cc.o
+In file included from /usr/include/c++/16/bits/stl_algo.h:61,
+                 from /usr/include/c++/16/algorithm:63,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:24,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/thread_pool/thread_pool.h:36,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/iguana/iguana.h:38,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/iguana/iguana.cc:17:
+In function ‘constexpr void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = double*; _Distance = long int; _Tp = double; _Compare = less<void>]’,
+    inlined from ‘constexpr void std::__make_heap(_RandomAccessIterator, _RandomAccessIterator, _Compare&) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_heap.h:357:22,
+    inlined from ‘constexpr void std::__heap_select(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1593:23,
+    inlined from ‘constexpr void std::__partial_sort(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1876:25,
+    inlined from ‘constexpr void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = double*; _Size = long int; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1892:27,
+    inlined from ‘constexpr void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1913:25,
+    inlined from ‘constexpr void std::sort(_RAIter, _RAIter) [with _RAIter = double*]’ at /usr/include/c++/16/bits/stl_algo.h:4817:18,
+    inlined from ‘static double hwy::CostDistribution::Median(double*, size_t)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:112:14,
+    inlined from ‘static double hwy::CostDistribution::MAD(const double*, size_t, double)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:124:18,
+    inlined from ‘void hwy::CostDistribution::RemoveOutliers()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:137:27,
+    inlined from ‘void hwy::CostDistribution::WarmUpOnline()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:223:19:
+/usr/include/c++/16/bits/stl_heap.h:246:36: warning: array subscript [17, 1152921504606846973] is outside array bounds of ‘double [14]’ [-Warray-bounds=]
+  246 |           *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first
+      |                                    ^
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h: In member function ‘void hwy::CostDistribution::WarmUpOnline()’:
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:120:12: note: at offset [136, 9223372036854775784] into object ‘abs_dev’ of size 112
+  120 |     double abs_dev[kMaxValues];
+      |            ^~~~~~~
+[ 89%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/image/image.cc.o
+[ 91%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqargsort.cc.o
+[ 92%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/sort/vqsort.cc.o
+[ 94%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/thread_pool/thread_pool.cc.o
+[ 95%] Building CXX object third_party/highway/CMakeFiles/hwy_contrib.dir/hwy/contrib/thread_pool/topology.cc.o
+In file included from /usr/include/c++/16/bits/stl_algo.h:61,
+                 from /usr/include/c++/16/algorithm:63,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:24,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/thread_pool/thread_pool.h:36,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/hash/shardmul.h:29,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/hash/shardmul.cc:19:
+In function ‘constexpr void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = double*; _Distance = long int; _Tp = double; _Compare = less<void>]’,
+    inlined from ‘constexpr void std::__make_heap(_RandomAccessIterator, _RandomAccessIterator, _Compare&) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_heap.h:357:22,
+    inlined from ‘constexpr void std::__heap_select(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1593:23,
+    inlined from ‘constexpr void std::__partial_sort(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1876:25,
+    inlined from ‘constexpr void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = double*; _Size = long int; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1892:27,
+    inlined from ‘constexpr void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1913:25,
+    inlined from ‘constexpr void std::sort(_RAIter, _RAIter) [with _RAIter = double*]’ at /usr/include/c++/16/bits/stl_algo.h:4817:18,
+    inlined from ‘static double hwy::CostDistribution::Median(double*, size_t)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:112:14,
+    inlined from ‘static double hwy::CostDistribution::MAD(const double*, size_t, double)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:124:18,
+    inlined from ‘void hwy::CostDistribution::RemoveOutliers()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:137:27,
+    inlined from ‘void hwy::CostDistribution::WarmUpOnline()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:223:19:
+/usr/include/c++/16/bits/stl_heap.h:246:36: warning: array subscript [17, 1152921504606846973] is outside array bounds of ‘double [14]’ [-Warray-bounds=]
+  246 |           *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first
+      |                                    ^
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h: In member function ‘void hwy::CostDistribution::WarmUpOnline()’:
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:120:12: note: at offset [136, 9223372036854775784] into object ‘abs_dev’ of size 112
+  120 |     double abs_dev[kMaxValues];
+      |            ^~~~~~~
+In file included from /usr/include/c++/16/bits/stl_algo.h:61,
+                 from /usr/include/c++/16/algorithm:63,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:24,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/thread_pool/thread_pool.h:36,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/hash/cuckoo2x2.h:28,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/hash/cuckoo2x2.cc:19:
+In function ‘constexpr void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = double*; _Distance = long int; _Tp = double; _Compare = less<void>]’,
+    inlined from ‘constexpr void std::__make_heap(_RandomAccessIterator, _RandomAccessIterator, _Compare&) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_heap.h:357:22,
+    inlined from ‘constexpr void std::__heap_select(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1593:23,
+    inlined from ‘constexpr void std::__partial_sort(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1876:25,
+    inlined from ‘constexpr void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = double*; _Size = long int; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1892:27,
+    inlined from ‘constexpr void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1913:25,
+    inlined from ‘constexpr void std::sort(_RAIter, _RAIter) [with _RAIter = double*]’ at /usr/include/c++/16/bits/stl_algo.h:4817:18,
+    inlined from ‘static double hwy::CostDistribution::Median(double*, size_t)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:112:14,
+    inlined from ‘static double hwy::CostDistribution::MAD(const double*, size_t, double)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:124:18,
+    inlined from ‘void hwy::CostDistribution::RemoveOutliers()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:137:27,
+    inlined from ‘void hwy::CostDistribution::WarmUpOnline()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:223:19:
+/usr/include/c++/16/bits/stl_heap.h:246:36: warning: array subscript [17, 1152921504606846973] is outside array bounds of ‘double [14]’ [-Warray-bounds=]
+  246 |           *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first
+      |                                    ^
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h: In member function ‘void hwy::CostDistribution::WarmUpOnline()’:
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:120:12: note: at offset [136, 9223372036854775784] into object ‘abs_dev’ of size 112
+  120 |     double abs_dev[kMaxValues];
+      |            ^~~~~~~
+In file included from /usr/include/c++/16/bits/stl_algo.h:61,
+                 from /usr/include/c++/16/algorithm:63,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:24,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/thread_pool/thread_pool.h:36,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/hash/phast.h:28,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/contrib/hash/phast.cc:19:
+In function ‘constexpr void std::__adjust_heap(_RandomAccessIterator, _Distance, _Distance, _Tp, _Compare) [with _RandomAccessIterator = double*; _Distance = long int; _Tp = double; _Compare = less<void>]’,
+    inlined from ‘constexpr void std::__make_heap(_RandomAccessIterator, _RandomAccessIterator, _Compare&) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_heap.h:357:22,
+    inlined from ‘constexpr void std::__heap_select(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1593:23,
+    inlined from ‘constexpr void std::__partial_sort(_RandomAccessIterator, _RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1876:25,
+    inlined from ‘constexpr void std::__introsort_loop(_RandomAccessIterator, _RandomAccessIterator, _Size, _Compare) [with _RandomAccessIterator = double*; _Size = long int; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1892:27,
+    inlined from ‘constexpr void std::__sort(_RandomAccessIterator, _RandomAccessIterator, _Compare) [with _RandomAccessIterator = double*; _Compare = less<void>]’ at /usr/include/c++/16/bits/stl_algo.h:1913:25,
+    inlined from ‘constexpr void std::sort(_RAIter, _RAIter) [with _RAIter = double*]’ at /usr/include/c++/16/bits/stl_algo.h:4817:18,
+    inlined from ‘static double hwy::CostDistribution::Median(double*, size_t)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:112:14,
+    inlined from ‘static double hwy::CostDistribution::MAD(const double*, size_t, double)’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:124:18,
+    inlined from ‘void hwy::CostDistribution::RemoveOutliers()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:137:27,
+    inlined from ‘void hwy::CostDistribution::WarmUpOnline()’ at /home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:223:19:
+/usr/include/c++/16/bits/stl_heap.h:246:36: warning: array subscript [17, 1152921504606846973] is outside array bounds of ‘double [14]’ [-Warray-bounds=]
+  246 |           *(__first + __holeIndex) = _GLIBCXX_MOVE(*(__first
+      |                                    ^
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h: In member function ‘void hwy::CostDistribution::WarmUpOnline()’:
+/home/gaikwadyash905/Downloads/cdfsort/third_party/highway/hwy/auto_tune.h:120:12: note: at offset [136, 9223372036854775784] into object ‘abs_dev’ of size 112
+  120 |     double abs_dev[kMaxValues];
+      |            ^~~~~~~
+[ 97%] Linking CXX static library libhwy_contrib.a
+[ 97%] Built target hwy_contrib
+[ 98%] Building CXX object CMakeFiles/bench_suites.dir/bench/bench_suites.cpp.o
+In file included from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/tbb/include/tbb/concurrent_queue.h:20,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o/scheduler.hpp:45,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o/ips4o_fwd.hpp:44,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o/ips4o.hpp:42,
+                 from /home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/ips4o_journal/include/ips4o.hpp:38,
+                 from /home/gaikwadyash905/Downloads/cdfsort/bench/bench_suites.cpp:14:
+/home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/tbb/include/tbb/internal/_concurrent_queue_impl.h:744:21: warning: ‘template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator’ is deprecated [-Wdeprecated-declarations]
+  744 |         public std::iterator<std::forward_iterator_tag,Value> {
+      |                     ^~~~~~~~
+In file included from /usr/include/c++/16/bits/stl_algobase.h:64,
+                 from /usr/include/c++/16/algorithm:62,
+                 from /home/gaikwadyash905/Downloads/cdfsort/include/cdfsort.hpp:25,
+                 from /home/gaikwadyash905/Downloads/cdfsort/bench/bench_suites.cpp:12:
+/usr/include/c++/16/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+/home/gaikwadyash905/Downloads/cdfsort/third_party/ips4o-benchmark-suite/extern/tbb/include/tbb/internal/_concurrent_queue_impl.h:1003:21: warning: ‘template<class _Category, class _Tp, class _Distance, class _Pointer, class _Reference> struct std::iterator’ is deprecated [-Wdeprecated-declarations]
+ 1003 |         public std::iterator<std::forward_iterator_tag,Value> {
+      |                     ^~~~~~~~
+/usr/include/c++/16/bits/stl_iterator_base_types.h:129:34: note: declared here
+  129 |     struct _GLIBCXX17_DEPRECATED iterator
+      |                                  ^~~~~~~~
+[100%] Linking CXX executable bench_suites
+[100%] Built target bench_suites
+gmake[1]: Leaving directory '/home/gaikwadyash905/Downloads/cdfsort/build'
+./build/bench_suites --sizes 10000,100000,1000000,10000000 --type u64 --dist uniform,random_d20,random_p5,random_s95,unsorted_head_s95,random_z1,normal,lognormal,root_dups,outlier_sandwich,sorted_1pct_swaps,sorted_runs_1k,interleaved_asc_desc --reps 3
+uniform            u64    n=10000      | std::sort:0.53ms | pdqsort:0.25ms | blockq:0.27ms | ska_sort:0.25ms | ips4o:0.28ms | ips2ra:0.23ms | learned:0.55ms | vqsort:0.12ms | cdfsort:0.21ms
+random_d20         u64    n=10000      | std::sort:0.26ms | pdqsort:0.06ms | blockq:0.11ms | ska_sort:0.15ms | ips4o:0.06ms | ips2ra:0.04ms | learned:0.26ms | vqsort:0.02ms | cdfsort:0.02ms
+random_p5          u64    n=10000      | std::sort:0.10ms | pdqsort:0.02ms | blockq:0.09ms | ska_sort:0.19ms | ips4o:0.05ms | ips2ra:0.21ms | learned:0.11ms | vqsort:0.01ms | cdfsort:0.03ms
+random_s95         u64    n=10000      | std::sort:0.31ms | pdqsort:0.21ms | blockq:0.20ms | ska_sort:0.18ms | ips4o:0.16ms | ips2ra:0.09ms | learned:0.29ms | vqsort:0.12ms | cdfsort:0.04ms
+unsorted_head_s95  u64    n=10000      | std::sort:0.21ms | pdqsort:0.21ms | blockq:0.21ms | ska_sort:0.14ms | ips4o:0.15ms | ips2ra:0.09ms | learned:0.22ms | vqsort:0.12ms | cdfsort:0.05ms
+random_z1          u64    n=10000      | std::sort:0.43ms | pdqsort:0.18ms | blockq:0.21ms | ska_sort:0.22ms | ips4o:0.18ms | ips2ra:0.12ms | learned:0.43ms | vqsort:0.09ms | cdfsort:0.13ms
+normal             u64    n=10000      | std::sort:0.33ms | pdqsort:0.15ms | blockq:0.16ms | ska_sort:0.25ms | ips4o:0.16ms | ips2ra:0.17ms | learned:0.32ms | vqsort:0.07ms | cdfsort:0.16ms
+lognormal          u64    n=10000      | std::sort:0.50ms | pdqsort:0.24ms | blockq:0.26ms | ska_sort:0.26ms | ips4o:0.24ms | ips2ra:0.17ms | learned:0.50ms | vqsort:0.11ms | cdfsort:0.17ms
+root_dups          u64    n=10000      | std::sort:0.35ms | pdqsort:0.09ms | blockq:0.14ms | ska_sort:0.14ms | ips4o:0.12ms | ips2ra:0.07ms | learned:0.35ms | vqsort:0.05ms | cdfsort:0.02ms
+outlier_sandwich   u64    n=10000      | std::sort:0.53ms | pdqsort:0.27ms | blockq:0.26ms | ska_sort:0.32ms | ips4o:0.24ms | ips2ra:0.34ms | learned:0.53ms | vqsort:0.11ms | cdfsort:0.30ms
+sorted_1pct_swaps  u64    n=10000      | std::sort:0.09ms | pdqsort:0.06ms | blockq:0.09ms | ska_sort:0.22ms | ips4o:0.15ms | ips2ra:0.13ms | learned:0.09ms | vqsort:0.12ms | cdfsort:0.03ms
+sorted_runs_1k     u64    n=10000      | std::sort:0.31ms | pdqsort:0.26ms | blockq:0.28ms | ska_sort:0.26ms | ips4o:0.25ms | ips2ra:0.19ms | learned:0.32ms | vqsort:0.12ms | cdfsort:0.22ms
+interleaved_asc_desc u64    n=10000      | std::sort:0.08ms | pdqsort:0.14ms | blockq:0.13ms | ska_sort:0.24ms | ips4o:0.20ms | ips2ra:0.17ms | learned:0.08ms | vqsort:0.11ms | cdfsort:0.11ms
+uniform            u64    n=100000     | std::sort:6.75ms | pdqsort:2.91ms | blockq:3.13ms | ska_sort:2.20ms | ips4o:2.78ms | ips2ra:2.22ms | learned:6.74ms | vqsort:1.27ms | cdfsort:2.98ms
+random_d20         u64    n=100000     | std::sort:2.71ms | pdqsort:0.56ms | blockq:1.04ms | ska_sort:1.45ms | ips4o:0.45ms | ips2ra:0.29ms | learned:2.69ms | vqsort:0.24ms | cdfsort:0.18ms
+random_p5          u64    n=100000     | std::sort:1.27ms | pdqsort:0.25ms | blockq:0.60ms | ska_sort:1.94ms | ips4o:0.47ms | ips2ra:1.76ms | learned:1.27ms | vqsort:0.10ms | cdfsort:0.29ms
+random_s95         u64    n=100000     | std::sort:7.07ms | pdqsort:2.34ms | blockq:2.45ms | ska_sort:2.28ms | ips4o:1.83ms | ips2ra:1.99ms | learned:7.04ms | vqsort:1.28ms | cdfsort:0.38ms
+unsorted_head_s95  u64    n=100000     | std::sort:2.80ms | pdqsort:2.39ms | blockq:2.46ms | ska_sort:2.29ms | ips4o:1.82ms | ips2ra:2.02ms | learned:2.81ms | vqsort:1.33ms | cdfsort:0.36ms
+random_z1          u64    n=100000     | std::sort:4.94ms | pdqsort:1.73ms | blockq:2.16ms | ska_sort:2.15ms | ips4o:1.67ms | ips2ra:1.28ms | learned:5.03ms | vqsort:0.84ms | cdfsort:1.18ms
+normal             u64    n=100000     | std::sort:3.96ms | pdqsort:1.77ms | blockq:1.75ms | ska_sort:2.33ms | ips4o:1.62ms | ips2ra:1.45ms | learned:4.00ms | vqsort:0.64ms | cdfsort:2.15ms
+lognormal          u64    n=100000     | std::sort:5.60ms | pdqsort:1.88ms | blockq:2.32ms | ska_sort:2.04ms | ips4o:1.82ms | ips2ra:1.33ms | learned:5.52ms | vqsort:1.07ms | cdfsort:1.10ms
+root_dups          u64    n=100000     | std::sort:3.98ms | pdqsort:0.91ms | blockq:1.48ms | ska_sort:1.50ms | ips4o:1.07ms | ips2ra:0.79ms | learned:4.01ms | vqsort:0.46ms | cdfsort:0.17ms
+outlier_sandwich   u64    n=100000     | std::sort:6.55ms | pdqsort:2.79ms | blockq:2.90ms | ska_sort:3.57ms | ips4o:2.49ms | ips2ra:3.28ms | learned:6.52ms | vqsort:1.27ms | cdfsort:3.06ms
+sorted_1pct_swaps  u64    n=100000     | std::sort:1.05ms | pdqsort:0.86ms | blockq:1.32ms | ska_sort:2.40ms | ips4o:1.70ms | ips2ra:1.37ms | learned:1.05ms | vqsort:1.29ms | cdfsort:0.28ms
+sorted_runs_1k     u64    n=100000     | std::sort:4.31ms | pdqsort:2.87ms | blockq:2.96ms | ska_sort:2.21ms | ips4o:2.58ms | ips2ra:2.05ms | learned:4.34ms | vqsort:1.28ms | cdfsort:2.67ms
+interleaved_asc_desc u64    n=100000     | std::sort:0.90ms | pdqsort:1.43ms | blockq:1.43ms | ska_sort:2.36ms | ips4o:2.04ms | ips2ra:1.45ms | learned:0.90ms | vqsort:1.16ms | cdfsort:1.56ms
+uniform            u64    n=1000000    | std::sort:75.81ms | pdqsort:32.77ms | blockq:34.17ms | ska_sort:23.18ms | ips4o:29.56ms | ips2ra:24.02ms | learned:40.14ms | vqsort:15.96ms | cdfsort:29.67ms
+random_d20         u64    n=1000000    | std::sort:29.35ms | pdqsort:6.85ms | blockq:11.26ms | ska_sort:16.50ms | ips4o:5.30ms | ips2ra:4.18ms | learned:31.23ms | vqsort:3.53ms | cdfsort:3.30ms
+random_p5          u64    n=1000000    | std::sort:16.22ms | pdqsort:3.26ms | blockq:9.29ms | ska_sort:22.41ms | ips4o:5.28ms | ips2ra:19.66ms | learned:15.88ms | vqsort:1.63ms | cdfsort:4.03ms
+random_s95         u64    n=1000000    | std::sort:59.22ms | pdqsort:29.60ms | blockq:28.64ms | ska_sort:17.55ms | ips4o:21.70ms | ips2ra:11.11ms | learned:36.36ms | vqsort:18.15ms | cdfsort:5.45ms
+unsorted_head_s95  u64    n=1000000    | std::sort:35.66ms | pdqsort:28.79ms | blockq:28.95ms | ska_sort:17.44ms | ips4o:20.58ms | ips2ra:10.46ms | learned:33.49ms | vqsort:15.10ms | cdfsort:5.15ms
+random_z1          u64    n=1000000    | std::sort:47.36ms | pdqsort:14.87ms | blockq:20.08ms | ska_sort:20.11ms | ips4o:14.73ms | ips2ra:11.01ms | learned:21.77ms | vqsort:10.60ms | cdfsort:11.22ms
+normal             u64    n=1000000    | std::sort:44.16ms | pdqsort:17.94ms | blockq:20.31ms | ska_sort:28.39ms | ips4o:17.00ms | ips2ra:18.08ms | learned:30.73ms | vqsort:9.66ms | cdfsort:20.57ms
+lognormal          u64    n=1000000    | std::sort:57.87ms | pdqsort:15.81ms | blockq:20.77ms | ska_sort:20.41ms | ips4o:16.12ms | ips2ra:11.06ms | learned:20.49ms | vqsort:8.83ms | cdfsort:11.53ms
+root_dups          u64    n=1000000    | std::sort:46.53ms | pdqsort:11.67ms | blockq:16.83ms | ska_sort:18.19ms | ips4o:11.75ms | ips2ra:8.54ms | learned:49.40ms | vqsort:6.14ms | cdfsort:2.87ms
+outlier_sandwich   u64    n=1000000    | std::sort:75.23ms | pdqsort:32.07ms | blockq:33.38ms | ska_sort:30.28ms | ips4o:30.85ms | ips2ra:31.78ms | learned:36.17ms | vqsort:15.99ms | cdfsort:19.63ms
+sorted_1pct_swaps  u64    n=1000000    | std::sort:14.03ms | pdqsort:11.97ms | blockq:16.78ms | ska_sort:28.27ms | ips4o:21.71ms | ips2ra:15.92ms | learned:30.15ms | vqsort:19.42ms | cdfsort:4.31ms
+sorted_runs_1k     u64    n=1000000    | std::sort:62.31ms | pdqsort:34.65ms | blockq:34.97ms | ska_sort:25.11ms | ips4o:30.87ms | ips2ra:24.48ms | learned:642.93ms | vqsort:18.21ms | cdfsort:30.88ms
+interleaved_asc_desc u64    n=1000000    | std::sort:12.70ms | pdqsort:17.08ms | blockq:17.64ms | ska_sort:27.39ms | ips4o:24.12ms | ips2ra:17.79ms | learned:27.14ms | vqsort:15.58ms | cdfsort:17.78ms
+uniform            u64    n=10000000   | std::sort:840.97ms | pdqsort:379.57ms | blockq:372.81ms | ska_sort:297.67ms | ips4o:342.04ms | ips2ra:302.87ms | learned:337.56ms | vqsort:220.18ms | cdfsort:307.75ms
+random_d20         u64    n=10000000   | std::sort:291.53ms | pdqsort:86.92ms | blockq:127.09ms | ska_sort:155.02ms | ips4o:56.09ms | ips2ra:46.82ms | learned:325.32ms | vqsort:55.81ms | cdfsort:35.45ms
+random_p5          u64    n=10000000   | std::sort:205.42ms | pdqsort:33.57ms | blockq:71.42ms | ska_sort:224.95ms | ips4o:54.73ms | ips2ra:201.11ms | learned:119.03ms | vqsort:22.17ms | cdfsort:42.64ms
+random_s95         u64    n=10000000   | std::sort:379.73ms | pdqsort:339.70ms | blockq:315.65ms | ska_sort:309.13ms | ips4o:258.96ms | ips2ra:276.48ms | learned:304.47ms | vqsort:221.26ms | cdfsort:55.52ms
+unsorted_head_s95  u64    n=10000000   | std::sort:375.43ms | pdqsort:311.78ms | blockq:319.06ms | ska_sort:304.29ms | ips4o:244.99ms | ips2ra:296.42ms | learned:284.67ms | vqsort:229.78ms | cdfsort:60.63ms
+random_z1          u64    n=10000000   | std::sort:527.99ms | pdqsort:183.83ms | blockq:201.17ms | ska_sort:217.69ms | ips4o:135.73ms | ips2ra:116.42ms | learned:182.24ms | vqsort:115.05ms | cdfsort:116.36ms
+normal             u64    n=10000000   | std::sort:523.28ms | pdqsort:213.25ms | blockq:251.05ms | ska_sort:233.56ms | ips4o:200.11ms | ips2ra:137.59ms | learned:259.33ms | vqsort:113.19ms | cdfsort:165.92ms
+lognormal          u64    n=10000000   | std::sort:559.85ms | pdqsort:179.30ms | blockq:222.16ms | ska_sort:240.13ms | ips4o:131.80ms | ips2ra:105.95ms | learned:217.93ms | vqsort:132.16ms | cdfsort:117.90ms
+root_dups          u64    n=10000000   | std::sort:556.66ms | pdqsort:157.94ms | blockq:185.48ms | ska_sort:186.69ms | ips4o:112.84ms | ips2ra:78.74ms | learned:194.56ms | vqsort:109.36ms | cdfsort:40.26ms
+outlier_sandwich   u64    n=10000000   | std::sort:838.34ms | pdqsort:315.49ms | blockq:367.88ms | ska_sort:241.81ms | ips4o:286.31ms | ips2ra:297.58ms | learned:1129.21ms | vqsort:215.78ms | cdfsort:135.98ms
+sorted_1pct_swaps  u64    n=10000000   | std::sort:195.79ms | pdqsort:161.33ms | blockq:182.31ms | ska_sort:261.72ms | ips4o:234.58ms | ips2ra:159.21ms | learned:241.50ms | vqsort:225.64ms | cdfsort:49.63ms
+sorted_runs_1k     u64    n=10000000   | std::sort:675.06ms | pdqsort:371.87ms | blockq:381.37ms | ska_sort:299.73ms | ips4o:311.67ms | ips2ra:284.13ms | learned:45389.24ms | vqsort:208.78ms | cdfsort:315.96ms
+interleaved_asc_desc u64    n=10000000   | std::sort:157.68ms | pdqsort:203.43ms | blockq:217.52ms | ska_sort:264.45ms | ips4o:263.15ms | ips2ra:175.67ms | learned:220.25ms | vqsort:208.06ms | cdfsort:174.04ms
+./build/bench_suites --size 10000000 --type u32,f64 --dist uniform,random_d20,random_p5,random_s95,random_z1,normal,lognormal,root_dups,outlier_sandwich,pareto --algos std::sort,pdqsort,ska_sort,ips4o,ips2ra,vqsort,cdfsort --reps 3
+uniform            u32    n=10000000   | std::sort:739.56ms | pdqsort:347.43ms | ska_sort:283.76ms | ips4o:312.98ms | ips2ra:303.04ms | vqsort:78.40ms | cdfsort:233.36ms
+random_d20         u32    n=10000000   | std::sort:268.71ms | pdqsort:62.22ms | ska_sort:74.94ms | ips4o:43.42ms | ips2ra:40.75ms | vqsort:30.20ms | cdfsort:21.81ms
+random_p5          u32    n=10000000   | std::sort:191.35ms | pdqsort:32.01ms | ska_sort:142.30ms | ips4o:55.63ms | ips2ra:92.29ms | vqsort:8.74ms | cdfsort:32.58ms
+random_s95         u32    n=10000000   | std::sort:915.08ms | pdqsort:315.91ms | ska_sort:275.06ms | ips4o:217.03ms | ips2ra:230.17ms | vqsort:95.77ms | cdfsort:34.93ms
+random_z1          u32    n=10000000   | std::sort:463.67ms | pdqsort:127.24ms | ska_sort:114.35ms | ips4o:120.94ms | ips2ra:99.22ms | vqsort:58.33ms | cdfsort:77.35ms
+normal             u32    n=10000000   | std::sort:497.90ms | pdqsort:202.40ms | ska_sort:141.45ms | ips4o:170.68ms | ips2ra:122.07ms | vqsort:52.72ms | cdfsort:141.60ms
+lognormal          u32    n=10000000   | std::sort:507.65ms | pdqsort:131.16ms | ska_sort:110.55ms | ips4o:110.88ms | ips2ra:87.07ms | vqsort:51.19ms | cdfsort:81.35ms
+root_dups          u32    n=10000000   | std::sort:456.50ms | pdqsort:123.74ms | ska_sort:80.55ms | ips4o:95.69ms | ips2ra:70.68ms | vqsort:48.85ms | cdfsort:20.52ms
+outlier_sandwich   u32    n=10000000   | std::sort:758.06ms | pdqsort:293.38ms | ska_sort:146.97ms | ips4o:275.30ms | ips2ra:195.89ms | vqsort:89.73ms | cdfsort:124.56ms
+pareto             u32    n=10000000   | std::sort:563.96ms | pdqsort:171.31ms | ska_sort:137.99ms | ips4o:152.49ms | ips2ra:123.65ms | vqsort:74.84ms | cdfsort:107.28ms
+uniform            f64    n=10000000   | std::sort:911.44ms | pdqsort:444.15ms | ska_sort:333.81ms | ips4o:408.12ms | ips2ra:290.29ms | vqsort:203.39ms | cdfsort:279.96ms
+random_d20         f64    n=10000000   | std::sort:318.22ms | pdqsort:93.39ms | ska_sort:189.76ms | ips4o:68.48ms | ips2ra:93.57ms | vqsort:70.45ms | cdfsort:100.98ms
+random_p5          f64    n=10000000   | std::sort:258.11ms | pdqsort:40.91ms | ska_sort:181.19ms | ips4o:67.46ms | ips2ra:245.51ms | vqsort:32.40ms | cdfsort:66.40ms
+random_s95         f64    n=10000000   | std::sort:355.17ms | pdqsort:373.78ms | ska_sort:301.21ms | ips4o:291.52ms | ips2ra:277.84ms | vqsort:216.31ms | cdfsort:72.53ms
+random_z1          f64    n=10000000   | std::sort:558.39ms | pdqsort:201.33ms | ska_sort:223.38ms | ips4o:151.05ms | ips2ra:174.28ms | vqsort:139.36ms | cdfsort:169.43ms
+normal             f64    n=10000000   | std::sort:939.34ms | pdqsort:421.96ms | ska_sort:333.85ms | ips4o:371.36ms | ips2ra:360.42ms | vqsort:210.66ms | cdfsort:319.55ms
+lognormal          f64    n=10000000   | std::sort:986.91ms | pdqsort:538.03ms | ska_sort:361.75ms | ips4o:369.15ms | ips2ra:334.74ms | vqsort:225.68ms | cdfsort:309.63ms
+root_dups          f64    n=10000000   | std::sort:541.28ms | pdqsort:189.84ms | ska_sort:208.42ms | ips4o:143.68ms | ips2ra:134.49ms | vqsort:102.32ms | cdfsort:177.06ms
+outlier_sandwich   f64    n=10000000   | std::sort:846.09ms | pdqsort:381.65ms | ska_sort:234.51ms | ips4o:341.12ms | ips2ra:243.38ms | vqsort:202.74ms | cdfsort:240.78ms
+pareto             f64    n=10000000   | std::sort:877.06ms | pdqsort:449.21ms | ska_sort:365.61ms | ips4o:349.22ms | ips2ra:328.46ms | vqsort:206.37ms | cdfsort:306.56ms

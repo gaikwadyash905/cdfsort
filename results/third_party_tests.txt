@@ -1,0 +1,274 @@
+RUSTC_BOOTSTRAP=1 cargo test --offline --release \
+	--manifest-path third_party/sort-research-rs/Cargo.toml \
+	--features cpp_cdfsort --test cdfsort_test
+warning: feature `negative_impls` is declared but not used
+  --> src/lib.rs:14:5
+   |
+14 |     negative_impls,
+   |     ^^^^^^^^^^^^^^
+   |
+   = note: `#[warn(unused_features)]` (part of `#[warn(unused)]`) on by default
+
+warning: feature `auto_traits` is declared but not used
+  --> src/lib.rs:15:5
+   |
+15 |     auto_traits,
+   |     ^^^^^^^^^^^
+
+warning: feature `core_intrinsics` is declared but not used
+ --> src/lib.rs:4:5
+  |
+4 |     core_intrinsics,
+  |     ^^^^^^^^^^^^^^^
+
+warning: feature `sized_type_properties` is declared but not used
+ --> src/lib.rs:9:5
+  |
+9 |     sized_type_properties,
+  |     ^^^^^^^^^^^^^^^^^^^^^
+
+warning: feature `portable_simd` is declared but not used
+  --> src/lib.rs:10:5
+   |
+10 |     portable_simd,
+   |     ^^^^^^^^^^^^^
+
+warning: `sort_research_rs` (lib) generated 5 warnings
+    Finished `release` profile [optimized] target(s) in 0.12s
+     Running tests/cdfsort_test.rs (third_party/sort-research-rs/target/release/build/sort_research_rs/74dcc0e8eae95f87/out/cdfsort_test-74dcc0e8eae95f87)
+
+running 34 tests
+
+Seed: 18293809297237338371
+Testing: cpp_cdfsort
+
+test basic ... ok
+test correct_i32_ascending ... ok
+test correct_i32_all_equal ... ok
+test correct_i32_descending ... ok
+test correct_i32_random_d2 ... ok
+test correct_i32_narrow ... ok
+test correct_i32_random_d1024 ... ok
+test correct_i32_random_d4 ... ok
+test correct_i32_random_d20 ... ok
+test correct_i32_random_d8 ... ok
+test correct_i32_random_d311 ... ok
+test correct_i32_random ... ok
+test correct_i32_random_s50 ... ok
+test correct_i32_pipe_organ ... ok
+test correct_i32_random_z1 ... ok
+test correct_i32_random_s95 ... ok
+test correct_u64_ascending ... ok
+test correct_u64_descending ... ok
+test correct_i32_saw_mixed_range ... ok
+test correct_u64_random_d2 ... ok
+test correct_i32_random_z1_03 ... ok
+test correct_u64_random_s95 ... ok
+test correct_i32_random_z2 ... ok
+test fixed_seed ... ok
+test correct_i32_saw_mixed ... ok
+test fixed_seed_rand_vec_prefix ... ok
+test int_edge ... ok
+test correct_u64_random_d20 ... ok
+test correct_u64_saw_mixed ... ok
+test correct_u64_random ... ok
+test correct_u64_random_z1 ... ok
+test exact_total_order_f32_and_f64 ... ok
+test exact_permutation_u32_and_i64 ... ok
+test weakness_regressions_rust_ffi ... ok
+
+test result: ok. 34 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.50s
+
+cmake -B third_party/LearnedSort/build -S third_party/LearnedSort \
+	-DCMAKE_BUILD_TYPE=Release -DCMAKE_POLICY_VERSION_MINIMUM=3.5 \
+	-DCMAKE_CXX_FLAGS="-include cstdint -include algorithm"
+-- The C compiler identification is GNU 16.2.1
+-- The CXX compiler identification is GNU 16.2.1
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: /usr/bin/cc - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: /usr/bin/c++ - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+CMake Deprecation Warning at third_party/googletest/CMakeLists.txt:4 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+CMake Deprecation Warning at third_party/googletest/googlemock/CMakeLists.txt:45 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+CMake Deprecation Warning at third_party/googletest/googletest/CMakeLists.txt:56 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Found Python: /usr/bin/python3.14 (found version "3.14.10") found components: Interpreter
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+-- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+-- Found Threads: TRUE
+CMake Deprecation Warning at third_party/googlebenchmark/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- LLVM FileCheck Found: /usr/bin/FileCheck
+-- Found Git: /usr/bin/git (found version "2.56.1")
+-- git Version: v0.0.0
+-- Version: 0.0.0
+-- Performing Test HAVE_CXX_FLAG_STD_CXX11
+-- Performing Test HAVE_CXX_FLAG_STD_CXX11 - Success
+-- Performing Test HAVE_CXX_FLAG_WALL
+-- Performing Test HAVE_CXX_FLAG_WALL - Success
+-- Performing Test HAVE_CXX_FLAG_WEXTRA
+-- Performing Test HAVE_CXX_FLAG_WEXTRA - Success
+-- Performing Test HAVE_CXX_FLAG_WSHADOW
+-- Performing Test HAVE_CXX_FLAG_WSHADOW - Success
+-- Performing Test HAVE_CXX_FLAG_WERROR
+-- Performing Test HAVE_CXX_FLAG_WERROR - Success
+-- Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32
+-- Performing Test HAVE_CXX_FLAG_WSHORTEN_64_TO_32 - Failed
+-- Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING
+-- Performing Test HAVE_CXX_FLAG_FSTRICT_ALIASING - Success
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED_DECLARATIONS - Success
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED
+-- Performing Test HAVE_CXX_FLAG_WNO_DEPRECATED - Success
+-- Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING
+-- Performing Test HAVE_CXX_FLAG_WSTRICT_ALIASING - Success
+-- Performing Test HAVE_CXX_FLAG_WD654
+-- Performing Test HAVE_CXX_FLAG_WD654 - Failed
+-- Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY
+-- Performing Test HAVE_CXX_FLAG_WTHREAD_SAFETY - Failed
+-- Performing Test HAVE_CXX_FLAG_COVERAGE
+-- Performing Test HAVE_CXX_FLAG_COVERAGE - Success
+-- Performing Test HAVE_STD_REGEX
+-- Performing Test HAVE_STD_REGEX
+-- Performing Test HAVE_STD_REGEX -- success
+-- Performing Test HAVE_GNU_POSIX_REGEX
+-- Performing Test HAVE_GNU_POSIX_REGEX
+-- Performing Test HAVE_GNU_POSIX_REGEX -- failed to compile
+-- Performing Test HAVE_POSIX_REGEX
+-- Performing Test HAVE_POSIX_REGEX
+-- Performing Test HAVE_POSIX_REGEX -- success
+-- Performing Test HAVE_STEADY_CLOCK
+-- Performing Test HAVE_STEADY_CLOCK
+-- Performing Test HAVE_STEADY_CLOCK -- success
+-- Performing Test BENCHMARK_HAS_O3_FLAG
+-- Performing Test BENCHMARK_HAS_O3_FLAG - Success
+-- Performing Test BENCHMARK_HAS_CXX03_FLAG
+-- Performing Test BENCHMARK_HAS_CXX03_FLAG - Failed
+-- Performing Test BENCHMARK_HAS_G0_FLAG
+-- Performing Test BENCHMARK_HAS_G0_FLAG - Success
+-- Performing Test BENCHMARK_HAS_FNO_STACK_PROTECTOR_FLAG
+-- Performing Test BENCHMARK_HAS_FNO_STACK_PROTECTOR_FLAG - Success
+CMake Deprecation Warning at third_party/radix_sort/CMakeLists.txt:1 (cmake_minimum_required):
+  Compatibility with CMake < 3.10 will be removed from a future version of
+  CMake.
+
+  Update the VERSION argument <min> value.  Or, use the <min>...<max> syntax
+  to tell CMake that the project requires at least <min> but has been updated
+  to work with policies introduced by <max> or earlier.
+
+
+-- Configuring done (10.2s)
+-- Generating done (0.3s)
+-- Build files have been written to: /home/gaikwadyash905/Downloads/cdfsort/third_party/LearnedSort/build
+cmake --build third_party/LearnedSort/build -j4 --target LearnedSort_tests
+gmake[1]: Entering directory '/home/gaikwadyash905/Downloads/cdfsort/third_party/LearnedSort/build'
+[  9%] Building CXX object third_party/radix_sort/CMakeFiles/radix_sort.dir/radix_sort.cpp.o
+[ 18%] Building CXX object third_party/googletest/googletest/CMakeFiles/gtest.dir/src/gtest-all.cc.o
+[ 27%] Linking CXX shared library ../../lib/libradix_sort.so
+[ 27%] Built target radix_sort
+[ 36%] Linking CXX static library ../../../lib/libgtest.a
+[ 36%] Built target gtest
+[ 54%] Building CXX object CMakeFiles/LearnedSort_tests.dir/unit_tests/all_inplace_ls_hmg_flagged_tests.cc.o
+[ 54%] Building CXX object CMakeFiles/LearnedSort_tests.dir/unit_tests/is4o_tests.cc.o
+[ 63%] Building CXX object CMakeFiles/LearnedSort_tests.dir/unit_tests/radix_sort_tests.cc.o
+[ 72%] Building CXX object CMakeFiles/LearnedSort_tests.dir/unit_tests/cdfsort_tests.cc.o
+[ 81%] Building CXX object CMakeFiles/LearnedSort_tests.dir/unit_tests/tests_driver.cc.o
+[ 90%] Building CXX object CMakeFiles/LearnedSort_tests.dir/unit_tests/timsort_tests.cc.o
+[100%] Linking CXX executable bin/LearnedSort_tests
+[100%] Built target LearnedSort_tests
+gmake[1]: Leaving directory '/home/gaikwadyash905/Downloads/cdfsort/third_party/LearnedSort/build'
+./third_party/LearnedSort/build/bin/LearnedSort_tests \
+	--gtest_filter="CDFSORT_LEARNED_TEST.*" --test_size=1000000
+Note: Google Test filter = CDFSORT_LEARNED_TEST.*
+[==========] Running 24 tests from 1 test suite.
+[----------] Global test environment set-up.
+[----------] 24 tests from CDFSORT_LEARNED_TEST
+[ RUN      ] CDFSORT_LEARNED_TEST.UniformDouble
+[       OK ] CDFSORT_LEARNED_TEST.UniformDouble (164 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.UniformUnsigned
+[       OK ] CDFSORT_LEARNED_TEST.UniformUnsigned (112 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.UniformInt
+[       OK ] CDFSORT_LEARNED_TEST.UniformInt (103 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.UniformUnsignedLong
+[       OK ] CDFSORT_LEARNED_TEST.UniformUnsignedLong (126 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.NormalDouble
+[       OK ] CDFSORT_LEARNED_TEST.NormalDouble (154 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.NormalUnsigned
+[       OK ] CDFSORT_LEARNED_TEST.NormalUnsigned (67 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.NormalInt
+[       OK ] CDFSORT_LEARNED_TEST.NormalInt (65 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.NormalLong
+[       OK ] CDFSORT_LEARNED_TEST.NormalLong (90 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.LognormalDouble
+[       OK ] CDFSORT_LEARNED_TEST.LognormalDouble (183 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.LognormalLong
+[       OK ] CDFSORT_LEARNED_TEST.LognormalLong (183 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.ExponentialDouble
+[       OK ] CDFSORT_LEARNED_TEST.ExponentialDouble (163 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.ExponentialLong
+[       OK ] CDFSORT_LEARNED_TEST.ExponentialLong (84 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.ChiSquaredDouble
+[       OK ] CDFSORT_LEARNED_TEST.ChiSquaredDouble (192 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.ChiSquaredLong
+[       OK ] CDFSORT_LEARNED_TEST.ChiSquaredLong (114 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.MixGaussDouble
+[       OK ] CDFSORT_LEARNED_TEST.MixGaussDouble (219 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.MixGaussLong
+[       OK ] CDFSORT_LEARNED_TEST.MixGaussLong (152 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.RootDupsUnsignedLong
+[       OK ] CDFSORT_LEARNED_TEST.RootDupsUnsignedLong (70 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.TwoDupsUnsignedLong
+[       OK ] CDFSORT_LEARNED_TEST.TwoDupsUnsignedLong (111 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.EightDupsUnsignedLong
+[       OK ] CDFSORT_LEARNED_TEST.EightDupsUnsignedLong (105 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.UniformMod16
+[       OK ] CDFSORT_LEARNED_TEST.UniformMod16 (58 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.ZipfLong
+[       OK ] CDFSORT_LEARNED_TEST.ZipfLong (5326 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.SortedDouble
+[       OK ] CDFSORT_LEARNED_TEST.SortedDouble (151 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.ReverseDouble
+[       OK ] CDFSORT_LEARNED_TEST.ReverseDouble (145 ms)
+[ RUN      ] CDFSORT_LEARNED_TEST.IdenticalDouble
+[       OK ] CDFSORT_LEARNED_TEST.IdenticalDouble (53 ms)
+[----------] 24 tests from CDFSORT_LEARNED_TEST (8192 ms total)
+
+[----------] Global test environment tear-down
+[==========] 24 tests from 1 test suite ran. (8192 ms total)
+[  PASSED  ] 24 tests.
